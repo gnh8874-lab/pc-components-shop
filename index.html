@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090a0c" />
+    <title>VOID — комп'ютери та комплектуючі</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <p>Безкоштовна доставка від <strong>5 000 ₴</strong></p>
+      <button class="announcement-close" aria-label="Закрити">×</button>
+    </div>
+
+    <header class="header">
+      <a class="brand" href="#" aria-label="VOID — головна">
+        <svg viewBox="0 0 38 38" aria-hidden="true"><path d="M19 3 34 11v16l-15 8-15-8V11l15-8Zm0 6L10 14v11l9 5 9-5V14l-9-5Zm0 5 4 2v6l-4 2-4-2v-6l4-2Z"/></svg>
+        <span>VOID</span>
+      </a>
+
+      <nav class="nav" aria-label="Головна навігація">
+        <a class="nav-link active" href="#">Головна</a>
+        <a class="nav-link" href="#catalog">Каталог</a>
+        <a class="nav-link" href="#pc">Готові ПК</a>
+        <a class="nav-link" href="#build">Зібрати ПК</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" id="searchToggle" aria-label="Пошук">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        </button>
+        <button class="icon-button" aria-label="Профіль">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20c.5-4 2.7-6 6.5-6s6 2 6.5 6"/></svg>
+        </button>
+        <button class="icon-button cart-button" id="cartToggle" aria-label="Кошик">
+          <svg viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.1c.2.9 1 1.5 1.9 1.5h7.8c.9 0 1.7-.6 1.9-1.5L20 8H7"/><circle cx="9" cy="19" r="1"/><circle cx="17" cy="19" r="1"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+          <p class="eyebrow">НОВА КОЛЕКЦІЯ 2026</p>
+          <h1>Потужність,<br>яку відчуваєш</h1>
+          <p class="hero-description">Готові ігрові системи та комплектуючі для тих, хто не йде на компроміси.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#catalog">До каталогу <span>→</span></a>
+            <a class="button button-ghost" href="#build">Зібрати ПК</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="pc-aura"></div>
+          <img src="https://images.unsplash.com/photo-1593640495253-23196b27a87f?auto=format&fit=crop&w=900&q=90" alt="Ігровий комп'ютер із RGB-підсвіткою" />
+          <div class="spec-card spec-card-top">
+            <span>GPU</span>
+            <strong>RTX 5070</strong>
+          </div>
+          <div class="spec-card spec-card-bottom">
+            <span>FPS</span>
+            <strong>240+</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories" id="catalog">
+        <a class="category-card" href="#products" data-filter="pc">
+          <div class="category-copy">
+            <span>01</span>
+            <h2>Готові ПК</h2>
+            <p>Від безкомпромісного геймінгу до щоденної роботи</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=700&q=85" alt="Готовий ПК" />
+        </a>
+        <a class="category-card" href="#products" data-filter="gpu">
+          <div class="category-copy">
+            <span>02</span>
+            <h2>Відеокарти</h2>
+            <p>Найсвіжіші GPU для мак­симального FPS</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=700&q=85" alt="Відеокарта" />
+        </a>
+        <a class="category-card" href="#products" data-filter="cpu">
+          <div class="category-copy">
+            <span>03</span>
+            <h2>Процесори</h2>
+            <p>Потужне серце для ігор та творчості</p>
+          </div>
+          <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=700&q=85" alt="Процесор" />
+        </a>
+      </section>
+
+      <section class="products-section" id="products">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">ПОПУЛЯРНЕ ЗАРАЗ</p>
+            <h2>Топові пропозиції</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Фільтр товарів">
+            <button class="filter-tab active" data-filter="all">Усе</button>
+            <button class="filter-tab" data-filter="pc">ПК</button>
+            <button class="filter-tab" data-filter="gpu">Відеокарти</button>
+            <button class="filter-tab" data-filter="cpu">Процесори</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </section>
+
+      <section class="build-banner" id="build">
+        <div class="build-content">
+          <p class="eyebrow">ПК-КОНСТРУКТОР</p>
+          <h2>Створимо твою<br>ідеальну систему</h2>
+          <p>Підберемо сумісні комплектуючі під бюджет і завдання</p>
+          <button class="button button-light">Розпочати збірку <span>→</span></button>
+        </div>
+        <div class="build-orbit">
+          <div class="orbit-ring ring-one"></div>
+          <div class="orbit-ring ring-two"></div>
+          <div class="orbit-core">
+            <svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="7"/></svg>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+      <div class="cart-header">
+        <h2>Кошик <span id="cartTitleCount">(0)</span></h2>
+        <button class="icon-button" id="cartClose" aria-label="Закрити кошик">×</button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <div class="cart-empty">Кошик порожній</div>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total"><span>Разом</span><strong id="cartTotal">0 ₴</strong></div>
+        <button class="button button-primary checkout-button">Оформити замовлення</button>
+      </div>
+    </aside>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="search-panel" id="searchPanel">
+      <div class="search-inner">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <input id="searchInput" type="search" placeholder="Що шукаєте?" autocomplete="off" />
+        <button id="searchClose" aria-label="Закрити пошук">×</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
